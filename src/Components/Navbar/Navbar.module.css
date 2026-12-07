@@ -1,0 +1,103 @@
+.navbar {
+  width: 100%;
+  padding: 22px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: 0.3s;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--primary);
+}
+
+.logo span {
+  color: var(--secondary);
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.links a {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 900;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  color: var(--secondary);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.themeButton {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 17px;
+}
+
+.authButton {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 14px;
+  background: transparent;
+  border: none;
+}
+
+.registerButton {
+  background: var(--primary);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.registerButton:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 18px 4%;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .actions {
+    gap: 10px;
+  }
+
+  .registerButton {
+    padding: 10px 13px;
+  }
+}

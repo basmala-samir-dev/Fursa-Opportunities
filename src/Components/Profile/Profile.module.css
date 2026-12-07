@@ -1,0 +1,74 @@
+.page {
+  min-height: 75vh;
+  padding: 70px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 500px;
+  height: fit-content;
+  padding: 40px;
+  text-align: center;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.avatar {
+  width: 85px;
+  height: 85px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.card h1 {
+  color: var(--text);
+}
+
+.description {
+  color: var(--muted);
+  margin: 10px 0 30px;
+}
+
+.info {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+}
+
+.info span {
+  color: var(--muted);
+}
+
+.info strong {
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.bookingLink,
+.card button {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 7px;
+  background: var(--primary);
+  color: white;
+  font-weight: 700;
+}
+
+.card button {
+  background: var(--secondary);
+}
